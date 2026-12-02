@@ -24,7 +24,7 @@ process COPY_READS {
     tag "${ sample_id }"
 
     input:
-        tuple val(sample_id), path("*.gz"), val(paired)
+        tuple val(sample_id), path("?.gz"), val(paired)
 
     output:
         tuple val(sample_id), path("${sample_id}*.gz"), val(paired), emit: raw_reads
